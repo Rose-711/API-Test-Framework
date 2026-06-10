@@ -31,7 +31,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/Rose-711/api-test-framework.git
+git clone https://github.com/Rose-711/API-Test-Framework.git
 cd api-test-framework
 
 # 安装依赖
@@ -89,16 +89,6 @@ api-test-framework/
 | 还款核销 | 全额还款、部分还款、费用冲销 | P0/P1 |
 | 逾期管理 | 逾期查询、逾期天数计算、罚金计算 | P1/P2 |
 | 接口通用 | Token鉴权、参数边界、响应时间 | P0/P1 |
-
-## 🎯 面试价值
-
-这个框架展示了你的测试工程能力：
-
-- **分层设计思维** — 代码复用，维护成本低
-- **接口测试方法论** — 正常+异常+边界全覆盖
-- **数据驱动** — 一套脚本多组数据
-- **报告能力** — Allure报告可视化，适合团队协作
-- **CI/CD意识** — 集成GitHub Actions自动执行
 
 ## 📄 License
 
